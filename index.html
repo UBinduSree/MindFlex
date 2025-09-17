@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MindFlex - Mental Fitness App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav aria-label="Primary Navigation">
+  <ul>
+    <li><a href="#hero" class="nav-link">Home</a></li>
+    <li><a href="#problem-solution" class="nav-link">Why MindFlex?</a></li>
+    <li><a href="#core-features" class="nav-link">Features</a></li>
+    <li><a href="#unique-value" class="nav-link">Unique Value</a></li>
+    <li><a href="#impact-testimonials" class="nav-link">Impact</a></li>
+    <li><a href="#contact" class="nav-link">Contact</a></li>
+  </ul>
+</nav>
+
+
+  <header id="hero" class="hero">
+  <div>
+    <h1>Your Daily Mental Fitness Partner</h1>
+    <p>Build emotional resilience in just 10 minutes a day with guided routines, journaling, breathing, and AI insights.</p>
+    <button class="btn-primary" id="start-journey-btn">Start Your Journey</button>
+  </div>
+  <div class="hero-image" id="heroImageContainer">
+    <img src="https://user-gen-media-assets.s3.amazonaws.com/gemini_images/fc80ec3e-b0a3-43ed-898f-c6c9af5dcb14.png" alt="MindFlex App on smartphone" />
+  </div>
+</header>
+
+
+    <!-- Problem → Solution -->
+  <section id="problem-solution" class="problem-solution container" aria-label="Problem and Solution">
+    <div class="box" id="problemBox">
+      <h3>The Problem</h3>
+      <p>Stress, anxiety, and lack of emotional support are rising among students and young professionals, impacting focus and wellbeing.</p>
+      <img src="https://user-gen-media-assets.s3.amazonaws.com/gemini_images/f115fbb7-f8a9-4b97-9db7-e739bbfc8753.png" alt="Stressed student studying" />
+    </div>
+    <div class="box" id="solutionBox">
+      <h3>Our Solution</h3>
+      <p>A gamified mental fitness app with AI-powered mood insights and a peer support network to make daily care simple, engaging, and personal.</p>
+      <img src="https://user-gen-media-assets.s3.amazonaws.com/gemini_images/f115fbb7-f8a9-4b97-9db7-e739bbfc8753.png" alt="Smiling youth using app" />
+    </div>
+  </section>
+
+  <!-- Core Features -->
+  <section id="core-features" class="features" aria-label="Core Features">
+    <h2>Core Features</h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">📝</div>
+        <h3 class="feature-title">Mood Tracker + Journaling</h3>
+        <p class="feature-desc">Log emotions, write reflections, and see trends that drive growth.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🧠</div>
+        <h3 class="feature-title">AI Emotion Insights</h3>
+        <p class="feature-desc">Personalized prompts and recommendations based on moods and habits.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">❤️</div>
+        <h3 class="feature-title">Breathing & Mindfulness</h3>
+        <p class="feature-desc">Guided routines to reset and relax in minutes, anytime.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🏅</div>
+        <h3 class="feature-title">Gamification</h3>
+        <p class="feature-desc">Earn badges, keep streaks, and advance on a progress map.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">⭐</div>
+        <h3 class="feature-title">Daily Affirmations</h3>
+        <p class="feature-desc">Positive nudges and habit cues to keep momentum strong.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔔</div>
+        <h3 class="feature-title">Smart Reminders</h3>
+        <p class="feature-desc">Adaptive nudges that align with routine and preference.</p>
+      </div>
+    </div>
+
+    <!-- Features carousel -->
+    <div class="carousel" aria-label="App feature screenshots carousel" tabindex="0">
+      <div class="carousel-track" id="carouselTrack">
+        <div class="carousel-item">
+          <img src="https://user-gen-media-assets.s3.amazonaws.com/gemini_images/78cb07d1-27d4-4e48-96ac-f3a0c05ddf4d.png" alt="Mood Tracker Screen" />
+          <p>Mood Tracker</p>
+        </div>
+        <div class="carousel-item">
+          <img src="https://user-gen-media-assets.s3.amazonaws.com/gemini_images/78cb07d1-27d4-4e48-96ac-f3a0c05ddf4d.png" alt="Daily Tasks Screen" />
+          <p>Daily Tasks</p>
+        </div>
+        <div class="carousel-item">
+          <img src="https://user-gen-media-assets.s3.amazonaws.com/gemini_images/78cb07d1-27d4-4e48-96ac-f3a0c05ddf4d.png" alt="Journaling Screen" />
+          <p>Journaling</p>
+        </div>
+        <div class="carousel-item">
+          <img src="https://user-gen-media-assets.s3.amazonaws.com/gemini_images/78cb07d1-27d4-4e48-96ac-f3a0c05ddf4d.png" alt="Gamification Badges" />
+          <p>Gamification Badges</p>
+        </div>
+        <div class="carousel-item">
+          <img src="https://user-gen-media-assets.s3.amazonaws.com/gemini_images/78cb07d1-27d4-4e48-96ac-f3a0c05ddf4d.png" alt="Peer Chat Screen" />
+          <p>Peer Chat</p>
+        </div>
+      </div>
+      <div class="carousel-buttons">
+        <button id="carouselPrev" aria-label="Previous Slide">&lt;</button>
+        <button id="carouselNext" aria-label="Next Slide">&gt;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Unique Value -->
+  <section id="unique-value" class="value-added container" aria-label="Unique Value Add">
+    <h2>What Makes Us Unique</h2>
+    <article class="value-item">
+      <div class="value-icon" aria-hidden="true">💬</div>
+      <div class="value-text">
+        <h3>Peer Listener Network</h3>
+        <p>Student-certified listeners offering safe, first-level emotional support.</p>
+      </div>
+    </article>
+    <article class="value-item">
+      <div class="value-icon" aria-hidden="true">🎤</div>
+      <div class="value-text">
+        <h3>FeelShare</h3>
+        <p>Anonymous audio journaling with AI tone analysis and calming feedback.</p>
+      </div>
+    </article>
+    <article class="value-item">
+      <div class="value-icon" aria-hidden="true">🌐</div>
+      <div class="value-text">
+        <h3>Regional AI Training</h3>
+        <p>Content localized for English and Indian languages for deeper resonance.</p>
+      </div>
+    </article>
+    <img class="network-img" src="https://user-gen-media-assets.s3.amazonaws.com/gemini_images/0f6dbf17-571a-4e05-914f-22907a4cf032.png" alt="Supportive network illustration" />
+  </section>
+
+  <!-- Impact and Testimonials -->
+  <section id="impact-testimonials" class="impact container" aria-label="Impact and Outcomes">
+    <h2>Impact & Outcomes</h2>
+    <div class="impact-cards">
+      <div class="impact-card">
+        <p>7,000</p>
+        <p>Burnout cases prevented yearly at 50k users</p>
+      </div>
+      <div class="impact-card">
+        <p>₹3–4 Cr</p>
+        <p>Saved in yearly productivity loss for institutions</p>
+      </div>
+      <div class="impact-card">
+        <p>10 Min</p>
+        <p>Daily routines that actually fit busy schedules</p>
+      </div>
+    </div>
+
+    <section class="testimonials" aria-label="Student Testimonials">
+      <div class="testimonial-list">
+        <div class="testimonial">“MindFlex helped me manage exam stress and sleep better.”</div>
+        <div class="testimonial">“The daily affirmations and journaling made me more consistent.”</div>
+        <div class="testimonial">“Peer listeners made it feel safe to open up without judgment.”</div>
+      </div>
+    </section>
+  </section>
+
+
+  <section class="cta">
+  <h2>Join 10,000+ students building mental fitness daily</h2>
+  <button class="btn-secondary" id="download-proto-btn">Download Prototype</button>
+  <button class="btn-primary" id="early-access-btn" style="margin-left:1rem;">Get Early Access</button>
+</section>
+
+  <!-- Contact Us -->
+  <section  id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm" aria-label="Contact Form">
+      <label for="nameInput">Name</label>
+      <input type="text" id="nameInput" name="name" placeholder="Your Name" required />
+      
+      <label for="emailInput">Email</label>
+      <input type="email" id="emailInput" name="email" placeholder="you@example.com" required />
+
+      <label for="messageInput">Message</label>
+      <textarea id="messageInput" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+
+  
+<footer>
+  <p style="color: white;">MindFlex &mdash; Because Mental Health Matters &copy; 2025</p>
+</footer>
+<script src="script.js"></script>
+
+  
+
+</body>
+</html>
