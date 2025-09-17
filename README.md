@@ -22,7 +22,7 @@ This is a bright, engaging, and fully responsive landing page built with HTML, C
 
 Check out the live landing page here:  
 
-🔗 [https://mindflexwellness.netlify.app](https://mindflexwellness.netlify.app)  
+🔗 [https://mindflexmentalwellness.netlify.app/](https://mindflexmentalwellness.netlify.app/)  
 
 ---
 
